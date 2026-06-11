@@ -1,0 +1,4 @@
+,CV ROC-AUC (tuned),CV ROC-AUC (default)
+Tuned LightGBM,0.9481,0.9459
+Tuned XGBoost,0.9456,0.9464
+Tuned Random Forest,0.9336,0.9297

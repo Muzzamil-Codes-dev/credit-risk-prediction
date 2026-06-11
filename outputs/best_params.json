@@ -1,0 +1,12 @@
+{
+  "model": "LightGBM",
+  "cv_roc_auc": 0.9481037474877064,
+  "params": {
+    "subsample": 0.85,
+    "num_leaves": 31,
+    "n_estimators": 400,
+    "min_child_samples": 40,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.7
+  }
+}
